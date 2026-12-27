@@ -62,3 +62,4 @@ Most days start in the Modeler with a layered PSD already imported. The user spe
 Live2d Cubism 4 Standard is a product of Live2D Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature behavior can differ between minor releases.
 
 <!-- m:ae67765d1a -->
+
